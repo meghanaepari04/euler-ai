@@ -1,0 +1,24 @@
+name: eulerai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - numpy<2.0
+  - pip:
+      - chromadb==0.4.24
+      - sentence-transformers
+      - transformers
+      - torch
+      - streamlit
+      - fastapi
+      - uvicorn
+      - pydantic
+      - pydantic-settings
+      - requests
+      - python-dotenv
+      - feedparser
+      - langchain
+      - langchain-groq
+      - groq
